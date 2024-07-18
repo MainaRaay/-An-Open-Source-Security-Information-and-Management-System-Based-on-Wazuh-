@@ -1,0 +1,30 @@
+hosts:
+    - env-1:
+        url: https://45-33-100-124.ip.linodeusercontent.com
+        port: 55000
+        username: kali
+        password: 1234
+        run_as: true
+    
+pattern: 'wazuh-alerts-*'
+timeout: 20000
+ip.selector: true
+ip.ignore: []
+logs.level: info
+hideManagerAlerts: true
+
+# Monitoring
+wazuh.monitoring.enabled: true
+wazuh.monitoring.frequency: 900
+wazuh.monitoring.pattern: wazuh-monitoring-*
+wazuh.monitoring.creation: w
+
+# Health checks
+checks.pattern : true
+checks.template: true
+checks.fields  : true
+checks.api     : true
+checks.setup   : true
+checks.metaFields: true
+checks.timeFilter: true
+checks.maxBuckets: true
