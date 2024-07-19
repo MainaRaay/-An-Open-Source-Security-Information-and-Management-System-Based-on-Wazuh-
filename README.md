@@ -31,7 +31,7 @@ As a tool it has an array of features but we will be focusing on the following  
 * File integrity monitoring
 * Intrusion detection
 * Log data analysis
-* 
+
 ## Tools
 Tools to be utilized are:
 * Akamai
