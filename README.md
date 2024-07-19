@@ -1,6 +1,10 @@
 #  An Open-Source Security Information and Management System Based on Wazuh 
 
 This tool aims at  greatly improving security by monitoring agents by providing  threat prevention, detection, and incident response. Center of foucus is protecting and monitoring data and events across virtualized and cloud-based environmengts. A simple attack simulation will be documented to put the tool to the test.
+
+# SYSTEM ARCHITECTURE 
+<img width="904" alt="Screenshot 2024-07-19 at 2 08 54 PM" src="https://github.com/user-attachments/assets/9c6e7410-93bd-4d59-b646-99bb899c5495">
+
 ## Main Objective
 Implement a robust SIEM system capable of detecting and responding to security threats in real-time across multiple agent environments
 
@@ -17,7 +21,7 @@ In addition to agent-based monitoring capabilities, the SIEM  platform can monit
 
 ## Methodology
 
-The methodology that will be used in this system development is rapid prototyping methodology. Similar to rapid threat modelling this methodology is incorporated with SIEMs in order to provide a quick proof of concept solution to a problem focusing on time, enhancing flexibility, and ensuring continuous improvements.
+The methodology that will be used in this system development is rapid prototyping methodology. Similar to rapid threat modelling this methodology is incorporated with SIEMs in order to provide a quick proof of concept solution to a problem focusing on time, enhancing flexibility, and ensuring continuous improvements.From Akamai implementation adoption of IaaS(Infrastructure as a Service) to deploy Wazuh, the Wazuh server, Virtual Machines and other Wazuh Components(https://www.linode.com/marketplace/apps/linode/wazuh/ )
 
 
 ## Wazuh Capabilities
