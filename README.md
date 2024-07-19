@@ -3,8 +3,7 @@
 This tool aims at  greatly improving security by monitoring agents by providing  threat prevention, detection, and incident response. Center of foucus is protecting and monitoring data and events across virtualized and cloud-based environmengts. A simple attack simulation will be documented to put the tool to the test.
 ## Main Objective
 Implement a robust SIEM system capable of detecting and responding to security threats in real-time across multiple agent environments
-## Objectives 
-******
+
 ## Scope
 
 Log data collection: Log collector module to collect logs from monitored endpoints, applications, and network devices. The server then analyzes the collected logs in real-time using decoders and rules
