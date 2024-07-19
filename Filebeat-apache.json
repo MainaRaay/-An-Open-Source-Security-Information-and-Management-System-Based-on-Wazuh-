@@ -1,0 +1,42 @@
+{                                                                          
+                    "http.request.method",
+                    "url.original",
+                    "http.response.status_code"
+                ],
+                "description": "",
+                "hits": 0,
+                "kibanaSavedObjectMeta": {
+                    "searchSourceJSON": "{\"query\": {\"query\": \"event.dataset:apache.access\", \"language\": \"kuery\"}, \"highlight\": {\"post_tags\": [\"@/kibana-highlighte>
+                },
+                "sort": [
+                    "@timestamp",
+                    "desc"
+                ],
+                "title": "Apache access logs [Filebeat Apache] ECS",
+                "version": 1
+            },
+            "id": "Apache-access-logs-ecs",
+            "type": "search",
+            "version": 1
+        },
+        {
+            "attributes": {
+                "description": "Filebeat Apache module dashboard",
+                "hits": 0,
+                "kibanaSavedObjectMeta": {
+                    "searchSourceJSON": "{\"query\": {\"query\": \"\", \"language\": \"kuery\"}, \"filter\": [], \"version\": true, \"highlightAll\": true}"
+                },
+                "optionsJSON": "{\"darkTheme\": false}",
+                "panelsJSON": "[{\"type\": \"visualization\", \"size_x\": 12, \"size_y\": 3, \"panelIndex\": 1, \"id\": \"Apache-access-unique-IPs-map-ecs\", \"col\": 1, \"row\">
+                "timeRestore": false,
+                "title": "[Filebeat Apache] Access and error logs ECS",
+                "uiStateJSON": "{\"P-1\": {\"mapZoom\": 2, \"mapBounds\": {\"bottom_right\": {\"lat\": -3.864254615721396, \"lon\": 205.3125}, \"top_left\": {\"lat\": 67.7427590>
+                "version": 1
+            },
+            "id": "Filebeat-Apache-Dashboard-ecs",
+            "type": "dashboard",
+            "version": 2
+        }
+    ],
+    "version": "6.0.0-beta1-SNAPSHOT"
+}
