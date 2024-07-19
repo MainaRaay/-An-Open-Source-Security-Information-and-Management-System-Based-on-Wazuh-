@@ -18,7 +18,7 @@ In addition to agent-based monitoring capabilities, the SIEM  platform can monit
 
 ## Methodology
 
-The methodology that will be used in this system development is rapid prototyping methodology. Similar to rapid threat modelling this methodology is incorporated with SIEMs in order to provide a quick proof of concept solution to a problem focusing on time, enhancing flexibility, and ensuring continuous improvements.![image]
+The methodology that will be used in this system development is rapid prototyping methodology. Similar to rapid threat modelling this methodology is incorporated with SIEMs in order to provide a quick proof of concept solution to a problem focusing on time, enhancing flexibility, and ensuring continuous improvements.
 
 
 ## Wazuh Capabilities
