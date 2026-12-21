@@ -37,4 +37,5 @@ Tools to be utilized are:
 * Akamai
 * Virtual Box
 * Wazuh
+* Active agents Your laptop/pc,any virtual machine(i utilized 2 linux boxes)
 
